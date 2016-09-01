@@ -1,5 +1,5 @@
 Welcome to the OpenModbusTool wiki!
 
-![screenshot](screenshot1.png)
+![screenshot](wiki/screenshot1.png)
 
 
