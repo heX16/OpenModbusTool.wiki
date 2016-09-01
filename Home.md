@@ -1,2 +1,5 @@
-![](images/screenshot1)Welcome to the OpenModbusTool wiki!
+Welcome to the OpenModbusTool wiki!
+
+![screenshot](wiki/screenshot1.png)
+
 
